@@ -6,6 +6,9 @@ INTRANAV is an interactive, browser-based indoor wayfinding application featurin
 
 ---
 
+## Live link 
+https://intranav.vercel.app
+
 ## Quick Start
 
 ### Prerequisites
